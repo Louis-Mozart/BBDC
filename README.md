@@ -51,4 +51,4 @@ Thank you for reading this.
 
 ## Contact
 In case you have any questions, feel free to reach out
-email: louismozart17@gmail.com
+Email: louismozart17@gmail.com
