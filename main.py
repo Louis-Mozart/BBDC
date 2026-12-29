@@ -9,7 +9,6 @@ warnings.filterwarnings("ignore")
 # Random seed for reproducibility
 np.random.seed(1998) 
 
-
 parser = argparse.ArgumentParser()
 parser.add_argument("--data1", type=str, default='prof_data.csv', help = "path to the prof_data file of the competition")
 parser.add_argument("--data2", type=str, default="SessionData-all.csv", help = "path to the SessionData-all file of the competition")
@@ -19,7 +18,6 @@ parser.add_argument("--evaluate_score", type=str, default="yes", help="if yes, w
                     hence make sure  you have the prof_solution.csv file in this repo", choices=["yes", "no"])
 parser.add_argument("--save_our_solution", type =str, default = "yes", help = "if yes, we save our predictions file as csv", choices=["yes", "no"])
 args = parser.parse_args()
-
 
 Data1 = pd.read_csv(args.data1)
 prof_skeleton = pd.read_csv(args.prof_skeleton)
